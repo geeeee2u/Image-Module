@@ -42,3 +42,6 @@ next-env.d.ts
 
 # brainstorming companion files
 /.superpowers
+
+# isolated development worktrees
+/.worktrees
